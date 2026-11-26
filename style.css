@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800;900&display=swap');
+:root{--bg:#100b20;--panel:#1b1430;--panel2:#241a3d;--gold:#e8c46b;--gold2:#f6dfa0;--purple:#9c7bea;--lav:#c9b8ff;--text:#f7f1ff;--muted:#c2b7d5;--line:#493866;--green:#8ee0b0;--red:#ff9caa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 5%,#352052 0,transparent 35%),radial-gradient(ellipse at 90% 35%,#2a1c48 0,transparent 30%),var(--bg);color:var(--text);font-family:'Cairo',sans-serif;line-height:1.9;overflow-x:hidden}
+body:before{content:"أ ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن هـ و ي";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.045;color:var(--gold);font-family:'Amiri';font-size:clamp(28px,5vw,62px);line-height:2.2;word-spacing:22px;transform:rotate(-12deg) scale(1.25);letter-spacing:8px}
+a{color:inherit}.container{width:min(1120px,92%);margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid #ffffff18}.brand{font-weight:900;color:var(--gold);letter-spacing:.5px}.nav{display:flex;gap:18px;flex-wrap:wrap}.nav a{text-decoration:none;color:var(--muted);font-size:.9rem}.nav a:hover{color:var(--gold)}
+.hero{min-height:490px;display:grid;align-items:center;padding:65px 0 45px;position:relative}.eyebrow{color:var(--gold);font-weight:800}.hero h1{font-family:'Amiri',serif;font-size:clamp(2.7rem,7vw,5.4rem);line-height:1.25;margin:10px 0;color:var(--gold2);text-shadow:0 8px 35px #d8ae5530}.hero p{max-width:720px;color:var(--muted);font-size:1.08rem}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{border:1px solid var(--gold);background:linear-gradient(135deg,#d8b45c,#f2d98d);color:#21152e;padding:11px 22px;border-radius:14px;font:800 1rem 'Cairo';cursor:pointer;transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px #d6ad5530}.btn.secondary{background:transparent;color:var(--gold2)}.hero-mark{position:absolute;left:5%;top:50px;font:7rem 'Amiri';color:#d8b45c17;animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-18px) rotate(7deg)}}@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}@keyframes shimmer{0%,100%{box-shadow:0 0 0 #d8b45c00}50%{box-shadow:0 0 28px #d8b45c20}}
+section{padding:42px 0;scroll-margin-top:25px}.section-head{margin-bottom:22px}.kicker{color:var(--gold);font-size:.85rem;font-weight:800}.section-head h2{font:700 clamp(1.8rem,4vw,2.6rem) 'Amiri';margin:3px 0;color:var(--gold2)}.section-head p{color:var(--muted);margin:0}.card{background:linear-gradient(145deg,#211837ed,#171127ed);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 18px 50px #05030c35;transition:transform .3s,border-color .3s}.card:hover{transform:translateY(-4px);border-color:#a88bdf}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.verse{position:relative;overflow:hidden}.verse:after{content:"۞";position:absolute;left:14px;bottom:-28px;font:5rem 'Amiri';color:#e8c46b13}.verse-num{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#493568;color:var(--gold2);font-weight:900}.verse h3{font:700 1.4rem 'Amiri';color:var(--gold2);margin:10px 0}.verse p{color:var(--muted);margin:0}.verse .meaning{border-top:1px solid #ffffff18;margin-top:14px;padding-top:12px;color:#f5edff}.tag{display:inline-block;border:1px solid #876ab7;color:var(--lav);border-radius:999px;padding:2px 10px;font-size:.78rem;margin:4px 3px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.tab{background:#211837;color:var(--muted);border:1px solid var(--line);padding:9px 15px;border-radius:12px;cursor:pointer;font:700 .9rem 'Cairo';transition:.2s}.tab.active,.tab:hover{background:#4a356b;color:#fff;border-color:var(--gold)}.tab-panel{display:none;animation:rise .45s ease}.tab-panel.active{display:block}
+.beauty{border-right:3px solid var(--gold);padding:4px 16px;margin:14px 0}.beauty strong{color:var(--gold2)}.beauty p{margin:4px 0;color:var(--muted)}
+table{width:100%;border-collapse:collapse;overflow:hidden;border-radius:15px;background:#171127}th,td{padding:12px 14px;text-align:right;border-bottom:1px solid #493866}th{color:var(--gold2);background:#302249}td{color:var(--muted)}tr:last-child td{border:0}
+.note{background:#2a2040;border:1px solid #5a477b;padding:15px 18px;border-radius:15px;color:#e9defc;margin-top:15px}.note strong{color:var(--gold2)}
+.quizbox{max-width:800px}.question{font-size:1.15rem;font-weight:800;color:var(--gold2)}.answers{display:grid;gap:9px;margin:16px 0}.answer{background:#211837;border:1px solid var(--line);border-radius:12px;padding:11px 14px;text-align:right;color:var(--text);font:600 1rem 'Cairo';cursor:pointer;transition:.2s}.answer:hover{border-color:var(--gold);transform:translateX(-3px)}.answer.correct{background:#183b31;border-color:var(--green)}.answer.wrong{background:#44222e;border-color:var(--red)}.feedback{min-height:35px;color:var(--muted);font-weight:700}.quiz-controls{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.progress{height:7px;background:#392b50;border-radius:9px;overflow:hidden;margin:12px 0 20px}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--purple),var(--gold));transition:width .4s}.score{color:var(--gold2);font-weight:900}
+footer{text-align:center;padding:35px 0 55px;color:#a99dbd;border-top:1px solid #ffffff16;margin-top:35px}.reveal{opacity:0;transform:translateY(18px);transition:.7s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.nav{display:none}.hero{min-height:420px}.hero-mark{font-size:4rem;top:20px}.card{padding:17px}table{font-size:.88rem}}
+
+
+/* تنسيق القراءة الشعرية على هيئة صفحة أبيات */
+.poem-reading{
+  position:relative;
+  margin:24px 0 34px;
+  padding:clamp(18px,3.2vw,34px) clamp(14px,3vw,30px);
+  overflow:hidden;
+  border:1px solid #94733f;
+  border-radius:22px;
+  background:
+    radial-gradient(ellipse at 50% 0%,#e8c46b12,transparent 56%),
+    linear-gradient(145deg,#241a3bfa,#171127fa);
+  box-shadow:0 18px 52px #05030c4a,inset 0 0 35px #d8b45c08;
+}
+.poem-reading:before,.poem-reading:after{
+  content:"";
+  position:absolute;
+  width:34px;height:34px;
+  border-color:#d7b25f88;
+  border-style:solid;
+  pointer-events:none;
+}
+.poem-reading:before{top:9px;right:9px;border-width:1px 1px 0 0;border-radius:0 9px 0 0}
+.poem-reading:after{bottom:9px;left:9px;border-width:0 0 1px 1px;border-radius:0 0 0 9px}
+.poem-reading-heading{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:12px;flex-wrap:wrap;
+  padding:0 10px 15px;
+  margin-bottom:4px;
+  border-bottom:1px solid #e8c46b38;
+  color:var(--gold2);
+  font-weight:800;
+}
+.poem-reading-heading small{color:var(--muted);font-size:.78rem;font-weight:600}
+.poem-lines{width:100%;margin:0 auto}
+.poem-line{
+  direction:rtl;
+  display:grid;
+  grid-template-columns:34px minmax(0,1fr);
+  align-items:center;
+  gap:10px;
+  min-height:68px;
+  padding:11px 5px;
+  border-bottom:1px solid #d9b65b28;
+  transition:background .25s ease,transform .25s ease;
+}
+.poem-line:last-child{border-bottom:0}
+.poem-line:hover{background:#d9b65b09;transform:translateX(-2px)}
+.poem-number{
+  width:28px;height:28px;
+  display:grid;place-items:center;
+  border:1px solid #d5ad57;
+  border-radius:50%;
+  background:linear-gradient(145deg,#4a3568,#2b2040);
+  color:var(--gold2);
+  font:800 .78rem 'Cairo',sans-serif;
+  box-shadow:0 0 0 3px #d5ad5710;
+}
+.poem-hemistichs{
+  min-width:0;
+  display:grid;
+  direction:rtl;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+  align-items:center;
+  justify-items:center;
+  column-gap:clamp(7px,1.5vw,18px);
+  text-align:center;
+}
+.poem-half{
+  min-width:0;
+  color:#f5e8c8;
+  font:700 clamp(1rem,1.5vw,1.28rem)/1.9 'Amiri',serif;
+  text-wrap:pretty;
+}
+.poem-dots{
+  color:var(--gold);
+  font:800 1rem 'Cairo',sans-serif;
+  letter-spacing:2px;
+  white-space:nowrap;
+  text-shadow:0 0 13px #e8c46b38;
+  transform:translateY(-2px);
+}
+.poem-reading-end{
+  text-align:center;
+  color:var(--gold);
+  font:1.45rem 'Amiri',serif;
+  padding-top:13px;
+}
+.explanation-head{margin-top:30px}
+.poem-reading.reveal:not(.visible) .poem-line{opacity:0;transform:translateY(12px)}
+.poem-reading.reveal.visible .poem-line{animation:poemLineAppear .55s cubic-bezier(.2,.7,.2,1) both}
+.poem-reading.reveal.visible .poem-line:nth-child(1){animation-delay:.03s}
+.poem-reading.reveal.visible .poem-line:nth-child(2){animation-delay:.09s}
+.poem-reading.reveal.visible .poem-line:nth-child(3){animation-delay:.15s}
+.poem-reading.reveal.visible .poem-line:nth-child(4){animation-delay:.21s}
+.poem-reading.reveal.visible .poem-line:nth-child(5){animation-delay:.27s}
+.poem-reading.reveal.visible .poem-line:nth-child(6){animation-delay:.33s}
+.poem-reading.reveal.visible .poem-line:nth-child(7){animation-delay:.39s}
+.poem-reading.reveal.visible .poem-line:nth-child(8){animation-delay:.45s}
+.poem-reading.reveal.visible .poem-line:nth-child(9){animation-delay:.51s}
+@keyframes poemLineAppear{
+  from{opacity:0;transform:translateY(12px);filter:blur(2px)}
+  to{opacity:1;transform:translateY(0);filter:blur(0)}
+}
+@media(max-width:720px){
+  .poem-reading{padding:18px 12px}
+  .poem-line{grid-template-columns:28px minmax(0,1fr);gap:7px;min-height:62px;padding:10px 2px}
+  .poem-number{width:24px;height:24px;font-size:.7rem}
+  .poem-hemistichs{column-gap:5px}
+  .poem-half{font-size:clamp(.84rem,2.5vw,1.05rem);line-height:1.8}
+  .poem-dots{font-size:.78rem;letter-spacing:0}
+}
+@media(max-width:390px){
+  .poem-reading{padding:16px 8px}
+  .poem-line{grid-template-columns:24px minmax(0,1fr);gap:5px}
+  .poem-half{font-size:.8rem}
+  .poem-dots{font-size:.68rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .poem-reading.reveal.visible .poem-line{animation:none}
+}
